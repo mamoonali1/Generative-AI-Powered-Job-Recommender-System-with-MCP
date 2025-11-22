@@ -1,0 +1,7 @@
+streamlit
+chatgroq 
+GoogleGenerativeAIEmbeddings
+Langchain
+pymupdf 
+python-dotenv
+apify-client
